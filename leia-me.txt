@@ -1,0 +1,33 @@
+MTB GARAGEM — PWA versão inicial
+
+O que esta versão já oferece:
+- Cadastro e edição de clientes
+- Cadastro e edição de bicicletas
+- Ordens de serviço com status e valores
+- Checklists por tipo de serviço
+- Lançamentos básicos de receitas e despesas
+- Cadastro simples de estoque
+- Exportação e importação manual de backup JSON
+- Armazenamento local no navegador (IndexedDB)
+- Cache básico para abrir o app offline depois da primeira carga
+
+IMPORTANTE:
+1. Esta é uma primeira versão funcional/protótipo, não um sistema de produção auditado.
+2. Os dados ficam neste tablet/navegador. Limpar os dados do navegador pode apagá-los.
+3. Faça backup frequente em "Mais > Exportar backup" e guarde o arquivo em outro local.
+4. Ainda NÃO existe sincronização automática em nuvem entre dispositivos.
+5. Para instalar como PWA e usar service worker, publique os arquivos em um endereço HTTPS.
+   Opções comuns: hospedagem estática HTTPS ou servidor próprio com certificado.
+6. Abra o endereço no Chrome Android > menu ⋮ > "Instalar app" ou "Adicionar à tela inicial".
+7. Teste com dados fictícios antes de registrar clientes reais.
+8. Fotos, assinatura digital, emissão de PDF, permissões/contas, filtros avançados e sincronização em nuvem
+   são etapas futuras de desenvolvimento.
+9. A ordem de serviço/checklist é um apoio administrativo e não substitui procedimentos do fabricante,
+   treinamento técnico, inspeção de segurança ou autorização do cliente.
+
+Arquivos:
+- index.html: interface
+- app.js: funcionalidades
+- manifest.webmanifest: configuração PWA
+- sw.js: cache/offline
+- icon.svg: ícone
