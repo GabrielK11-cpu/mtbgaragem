@@ -1,56 +1,94 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#171717">
-<meta name="description" content="Sistema de gestão da oficina MTB GARAGEM">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>MTB GARAGEM | Gestão</title>
-<style>
-:root{--bg:#111;--panel:#1c1c1c;--panel2:#252525;--line:#383838;--red:#c51f2b;--red2:#ef4444;--txt:#f5f5f5;--muted:#aaa;--green:#36b37e;--amber:#e5a93d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:#171717;border-bottom:2px solid var(--red);padding:15px 18px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
-.brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand small{display:block;color:#f87171;font-size:10px;letter-spacing:2px}
-main{max-width:1100px;margin:auto;padding:16px 14px 90px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#191919;border-top:1px solid var(--line);display:flex;overflow:auto;z-index:10;padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;min-width:70px;border:0;background:none;color:#bbb;padding:10px 5px;font-size:11px}
-nav button.active{color:#fff;background:#2a1719;border-top:2px solid var(--red)}
-nav span{display:block;font-size:19px;margin-bottom:3px}
-h1{font-size:23px;margin:8px 0 4px}h2{font-size:18px;margin:18px 0 10px}
-.muted{color:var(--muted)}.small{font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px}
-.stat b{font-size:25px;display:block}.stat span{font-size:12px;color:var(--muted)}
-.btn{border:0;border-radius:9px;background:var(--red);color:white;padding:12px 14px;font-weight:700;cursor:pointer}
-.btn.secondary{background:#333;border:1px solid #555}.btn.danger{background:#6f1d24}.btn.full{width:100%}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-input,select,textarea{width:100%;background:#101010;border:1px solid #494949;border-radius:8px;color:#fff;padding:12px;font:inherit;margin-top:5px}
-textarea{min-height:75px;resize:vertical}label{display:block;color:#ddd;font-size:13px;margin:10px 0}
-.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}
-.item{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}
-.item strong{display:block}.pill{font-size:11px;background:#382326;color:#ffb4ba;border-radius:20px;padding:4px 8px}
-.check{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #333}.check input{width:20px;margin:0;flex:none}
-.hidden{display:none!important}.empty{padding:20px;text-align:center;color:var(--muted)}
-progress{width:100%;height:8px;accent-color:var(--red)}
-.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.toolbar input{flex:1;min-width:160px}
-.notice{background:#2c2416;border:1px solid #65502b;padding:11px;border-radius:9px;color:#f3d79d;font-size:12px;margin:12px 0}
-footer{color:#777;text-align:center;font-size:11px;padding:18px}
-@media(min-width:760px){main{padding:24px}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}nav{position:sticky;top:62px;bottom:auto;border:0;border-bottom:1px solid var(--line);justify-content:center}nav button{max-width:160px;font-size:13px}nav span{display:inline;margin-right:6px}header{position:sticky}.formgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Sistema de gerenciamento MTB GARAGEM">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>MTB GARAGEM</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: #191919;
+      padding: 22px;
+      border-bottom: 3px solid #e32636;
+    }
+    header h1 {
+      margin: 0;
+      color: #e32636;
+      letter-spacing: 2px;
+    }
+    header p { color: #aaa; margin-bottom: 0; }
+    main { padding: 20px; }
+    h2 { color: #e32636; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: #202020;
+      border: 1px solid #383838;
+      border-left: 4px solid #e32636;
+      border-radius: 9px;
+      padding: 20px;
+      min-height: 110px;
+    }
+    .card strong { display: block; font-size: 17px; }
+    .card span { color: #aaa; font-size: 13px; }
+    button {
+      background: #e32636;
+      color: white;
+      border: 0;
+      padding: 12px 18px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
 </head>
 <body>
-<header><div class="brand">MTB GARAGEM<small>GESTÃO DA OFICINA</small></div><div class="small muted" id="connection">● Verificando</div></header>
-<nav id="nav">
-<button data-page="home" class="active"><span>⌂</span>Início</button>
-<button data-page="clients"><span>♙</span>Clientes</button>
-<button data-page="bikes"><span>🚲</span>Bikes</button>
-<button data-page="orders"><span>▤</span>Ordens</button>
-<button data-page="finance"><span>R$</span>Financeiro</button>
-<button data-page="more"><span>⋯</span>Mais</button>
-</nav>
-<main id="app"></main>
-<footer>MTB GARAGEM • Dados salvos neste dispositivo</footer>
-<script src="app.js"></script>
-</body></html>
+  <header>
+    <h1>MTB GARAGEM</h1>
+    <p>Gestão profissional de oficina</p>
+  </header>
+
+  <main>
+    <h2>Painel inicial</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Clientes</strong>
+        <span>Cadastro de clientes</span>
+      </div>
+      <div class="card">
+        <strong>Bicicletas</strong>
+        <span>Cadastro de bicicletas</span>
+      </div>
+      <div class="card">
+        <strong>Ordens de serviço</strong>
+        <span>Controle de serviços</span>
+      </div>
+      <div class="card">
+        <strong>Financeiro</strong>
+        <span>Entradas e saídas</span>
+      </div>
+      <div class="card">
+        <strong>Estoque</strong>
+        <span>Peças e componentes</span>
+      </div>
+      <div class="card">
+        <strong>Relatórios</strong>
+        <span>Resumo da oficina</span>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
