@@ -1,19 +1,13 @@
+
 {
-  "name": "MTB GARAGEM - Gestão da Oficina",
+  "name": "MTB GARAGEM",
   "short_name": "MTB GARAGEM",
-  "lang": "pt-BR",
-  "start_url": "./",
+  "description": "Sistema de gerenciamento de oficina de bicicletas",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111111",
-  "theme_color": "#171717",
-  "description": "Gestão de clientes, bicicletas e serviços da MTB GARAGEM.",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "theme_color": "#111111",
+  "orientation": "portrait",
+  "lang": "pt-BR"
 }
